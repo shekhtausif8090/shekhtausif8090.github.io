@@ -12,7 +12,6 @@ HTML5, CSS3, JavaScript | React.js, TypeScript, Redux Toolkit, Next.js, Tailwind
 
 - NeoBrutalism design with vibrant colors and bold borders
 - **By The Numbers** - Impact metrics showcase
-- **What's Next** - Growth mindset & continuous learning
 - Fully responsive and accessible (WCAG 2.1)
 - Professional resume page (print-friendly)
 - SEO optimized with structured data
