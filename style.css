@@ -846,6 +846,217 @@ h2 {
 }
 
 /* ============================
+   BY THE NUMBERS SECTION
+   ============================ */
+
+.metrics-section {
+  padding: 6rem 0;
+  background: var(--color-bg);
+}
+
+.metrics-intro {
+  text-align: center;
+  margin-bottom: 3rem;
+}
+
+.metrics-intro p {
+  font-size: 1.3rem;
+  color: var(--color-text);
+  font-weight: 500;
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+}
+
+.metric-card {
+  padding: 2.5rem 2rem;
+  border: var(--border);
+  box-shadow: var(--shadow);
+  text-align: center;
+  transition: all 0.3s;
+  transform: rotate(-1deg);
+}
+
+.metric-card:nth-child(even) {
+  transform: rotate(1deg);
+}
+
+.metric-card:hover {
+  transform: rotate(0deg) translate(-4px, -4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.metric-icon {
+  font-size: 3.5rem;
+  margin-bottom: 1rem;
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.metric-number {
+  font-size: 3.5rem;
+  font-weight: 700;
+  font-family: "Space Mono", monospace;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.metric-label {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: #000;
+}
+
+.metric-desc {
+  font-size: 0.95rem;
+  color: #555;
+  font-weight: 500;
+}
+
+.metric-yellow {
+  background: var(--color-yellow);
+}
+
+.metric-cyan {
+  background: var(--color-cyan);
+}
+
+.metric-pink {
+  background: var(--color-pink);
+}
+
+.metric-lime {
+  background: var(--color-lime);
+}
+
+.metric-purple {
+  background: var(--color-purple);
+}
+
+.metric-accent {
+  background: var(--color-accent);
+  color: white;
+}
+
+.metric-accent .metric-label,
+.metric-accent .metric-number {
+  color: white;
+}
+
+.metric-accent .metric-desc {
+  color: rgba(255, 255, 255, 0.9);
+}
+
+/* ============================
+   WHAT'S NEXT SECTION
+   ============================ */
+
+.next-section {
+  padding: 6rem 0;
+  background:
+    linear-gradient(
+      135deg,
+      transparent 10%,
+      var(--color-yellow) 10%,
+      var(--color-yellow) 15%,
+      transparent 15%
+    ),
+    linear-gradient(
+      45deg,
+      transparent 85%,
+      var(--color-cyan) 85%,
+      var(--color-cyan) 90%,
+      transparent 90%
+    );
+}
+
+.next-content {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.next-box {
+  background: white;
+  border: var(--border);
+  box-shadow: var(--shadow);
+  padding: 2rem;
+  transition: all 0.3s;
+}
+
+.next-box:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: var(--shadow-hover);
+}
+
+.next-box.learning {
+  border-top: 8px solid var(--color-cyan);
+}
+
+.next-box.goals {
+  border-top: 8px solid var(--color-accent);
+}
+
+.next-box.interests {
+  border-top: 8px solid var(--color-lime);
+}
+
+.next-box h3 {
+  font-size: 1.5rem;
+  margin-bottom: 1.2rem;
+  color: #000;
+}
+
+.next-box ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.next-box li {
+  margin-bottom: 1rem;
+  font-size: 1rem;
+  line-height: 1.6;
+  padding-left: 1.8rem;
+  position: relative;
+}
+
+.next-box li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 1.2rem;
+}
+
+.next-box strong {
+  color: #000;
+  font-weight: 600;
+}
+
+.next-cta {
+  background: var(--color-accent);
+  color: white;
+  padding: 2rem;
+  border: var(--border);
+  box-shadow: var(--shadow);
+  text-align: center;
+  transform: rotate(-1deg);
+}
+
+.next-cta p {
+  font-size: 1.4rem;
+  font-weight: 600;
+  margin: 0;
+  line-height: 1.6;
+}
+
+/* ============================
    CONTACT SECTION
    ============================ */
 
@@ -1037,6 +1248,36 @@ h2 {
   .proud-card {
     padding: 2rem;
   }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .metric-card {
+    transform: rotate(0deg);
+  }
+
+  .metric-number {
+    font-size: 3rem;
+  }
+
+  .metric-icon {
+    font-size: 3rem;
+  }
+
+  .next-content {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .next-cta {
+    transform: rotate(0deg);
+  }
+
+  .next-cta p {
+    font-size: 1.2rem;
+  }
 }
 
 @media (max-width: 480px) {
@@ -1139,5 +1380,29 @@ h2 {
   .tech-pills span {
     font-size: 0.75rem;
     padding: 0.3rem 0.7rem;
+  }
+
+  .metric-number {
+    font-size: 2.5rem;
+  }
+
+  .metric-label {
+    font-size: 1rem;
+  }
+
+  .metric-icon {
+    font-size: 2.5rem;
+  }
+
+  .next-box h3 {
+    font-size: 1.2rem;
+  }
+
+  .next-box li {
+    font-size: 0.9rem;
+  }
+
+  .next-cta p {
+    font-size: 1.1rem;
   }
 }
