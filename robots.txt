@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://singhinusa.dev/sitemap.xml
+Sitemap: https://shekhtausif8090.github.io/sitemap.xml
